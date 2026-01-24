@@ -7,4 +7,4 @@ app.get('/', (req, res) => {
 
 app.listen(6500,() => {
     console.log('Servidor activo');
-});
+}); 
