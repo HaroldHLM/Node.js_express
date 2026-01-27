@@ -1,14 +1,16 @@
 const express = require('express');
 const router = express.Router();
 
-router.get('/profesores', (req, res) =>{
+router.get('/', (req, res) =>{
     res.json({msg: 'Consulta profesores'});
 });
 
-router.post('/profesores', (req, res) =>{
+router.post('/', (req, res) =>{
    res.json({msg: 'Ingreso profesor'}); 
 });
 
-router.delete('/profesores', (req, res) =>{
+router.delete('/', (req, res) =>{
    res.json({msg: 'Borrar profesor '}); 
-});
+}); 
+
+module.exports = router;
